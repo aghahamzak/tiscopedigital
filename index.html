@@ -1,0 +1,212 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>TISCOPE DIGITAL</title>
+<meta name="claude:search" content="One-page website for TISCOPE DIGITAL, a new mobile game studio starting on Google Play. Visitors can play a small endless-runner jumping game, see how each game is made, read the privacy policy and contact the studio by email. Illustrated moonlit night sky over midnight blue ground with pink accents with a yellow robot character. Game company landing page, studio homepage.">
+<meta name="description" content="TISCOPE DIGITAL is a new mobile game studio making Android games for Google Play.">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Figtree:wght@400;600;700&family=Lilita+One&display=swap">
+<style>
+/* One fixed palette: moonlit blue sky above, midnight ground below, pink accent. The page digs down through the ground. */
+:root{--sky:#0b1033;--glow:#4767cf;--ink:#170a22;--ground:#121944;--deep:#0a0e2b;--pale:#e8ecff;--gold:#ff7aa5}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth;scroll-padding-top:16px}
+body{margin:0;background:var(--deep);color:var(--pale);color-scheme:dark;font:17px/1.55 Figtree,system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3,.logo{font-family:"Lilita One","Arial Black",sans-serif;font-weight:400;line-height:1.05;margin:0;text-wrap:balance}
+h2{font-size:clamp(32px,4.6vw,50px)}h3{font-size:25px}p{margin:0;max-width:62ch}a{color:inherit}
+.band{padding:clamp(48px,7vw,92px) max(5vw,16px)}.in{max-width:1240px;margin:auto}
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:50px;padding:10px 24px;border:0;border-radius:14px;background:var(--gold);color:var(--ink);font:700 17px Figtree,system-ui,sans-serif;text-decoration:none;cursor:pointer;box-shadow:0 5px 0 #a82f5c}
+.btn:active{transform:translateY(4px);box-shadow:0 1px 0 #a82f5c}
+:focus-visible{outline:3px solid #fff;outline-offset:3px}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+
+<style>
+#top{background:linear-gradient(var(--sky),var(--glow) 82%);color:#fff;overflow:hidden}
+nav{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:4px 24px;padding:14px max(5vw,16px);position:relative;z-index:2}
+.logo{font-size:24px;text-decoration:none}
+nav div{display:flex;flex-wrap:wrap;gap:0 20px}nav div a{font-weight:700;text-decoration:none;padding:10px 0}nav div a:hover{text-decoration:underline}
+.intro{padding:clamp(18px,3vw,40px) max(5vw,16px) 0;position:relative;z-index:2}
+.intro h1{font-size:clamp(38px,5.6vw,60px);max-width:15ch}.intro p{margin:14px 0 20px;font-size:18px;font-weight:600;max-width:44ch}
+.row{display:flex;flex-wrap:wrap;gap:12px 20px;align-items:center}#msg{font-weight:700}
+#scene{display:block;width:100%;height:clamp(270px,44vh,430px);overflow:visible;touch-action:manipulation;cursor:pointer;user-select:none;-webkit-user-select:none}
+</style>
+<header id="top">
+<nav aria-label="Main"><a class="logo" href="#top">TISCOPE DIGITAL</a><div><a href="#games">Games</a><a href="#process">Process</a><a href="#privacy">Privacy</a><a href="#contact">Contact</a></div></nav>
+<div class="intro in" style="max-width:none">
+<h1>New games for Google Play</h1>
+<p>TISCOPE DIGITAL is a new mobile game studio. While we build our first release, try the little one below.</p>
+<div class="row"><button class="btn" id="play" type="button">Play</button><span id="msg" role="status">Tap or press space to jump</span></div>
+</div>
+<svg id="scene" viewBox="0 0 1200 460" preserveAspectRatio="xMinYMax slice" role="img" aria-label="A small yellow robot running across moonlit hills, jumping over crystals and collecting coins">
+<defs>
+<linearGradient id="g1" x2="0" y2="1"><stop stop-color="#3a56b4"/><stop offset="1" stop-color="#3049a2"/></linearGradient>
+<linearGradient id="g2" x2="0" y2="1"><stop stop-color="#2b3f94"/><stop offset="1" stop-color="#223279"/></linearGradient>
+<linearGradient id="g3" x2="0" y2="1"><stop stop-color="#1b2560"/><stop offset="1" stop-color="#141c4e"/></linearGradient>
+<path id="h1" d="M0 250C120 150 200 130 310 210S520 120 640 160 830 250 930 190 1110 170 1200 250V460H0Z"/>
+<path id="h2" d="M0 300C90 300 150 200 270 215S430 320 560 300 720 215 850 240 1050 330 1200 300V460H0Z"/>
+<g id="h3"><path d="M0 350C140 290 250 300 370 340S640 370 760 325 1040 310 1200 350V460H0Z"/>
+<path d="M430 350v-74M430 312l-17-15M900 322v-86M900 278l19-17" stroke="#141c4e" stroke-width="9" stroke-linecap="round"/><circle cx="430" cy="256" r="35"/><circle cx="405" cy="286" r="20"/><circle cx="900" cy="212" r="42"/><circle cx="928" cy="246" r="23"/></g>
+</defs>
+<g fill="#dfe7ff" opacity=".8"><circle cx="483" cy="-110" r="1.3"/><circle cx="811" cy="70" r="1.3"/><circle cx="184" cy="-352" r="1.3"/><circle cx="822" cy="142" r="1.8"/><circle cx="120" cy="-193" r="2.6"/><circle cx="1099" cy="-52" r="1.8"/><circle cx="353" cy="-312" r="1.8"/><circle cx="439" cy="-394" r="2.6"/><circle cx="533" cy="-142" r="1.3"/><circle cx="337" cy="-103" r="1.8"/><circle cx="762" cy="-332" r="2.6"/><circle cx="691" cy="-23" r="2.6"/><circle cx="509" cy="-238" r="1.3"/><circle cx="969" cy="-134" r="1.3"/><circle cx="1121" cy="-113" r="1.3"/><circle cx="597" cy="166" r="2.6"/><circle cx="638" cy="100" r="1.3"/><circle cx="847" cy="13" r="2.6"/><circle cx="590" cy="21" r="1.8"/><circle cx="330" cy="-182" r="1.8"/><circle cx="531" cy="-376" r="1.3"/><circle cx="94" cy="53" r="2.6"/><circle cx="574" cy="111" r="2.6"/><circle cx="965" cy="-69" r="1.3"/><circle cx="400" cy="-352" r="1.8"/><circle cx="415" cy="31" r="1.8"/><circle cx="376" cy="-56" r="1.8"/><circle cx="656" cy="151" r="1.3"/><circle cx="662" cy="-317" r="1.3"/><circle cx="468" cy="-136" r="2.6"/><circle cx="486" cy="-295" r="1.8"/><circle cx="363" cy="-123" r="1.8"/><circle cx="52" cy="-377" r="1.8"/><circle cx="169" cy="-128" r="2.6"/><circle cx="669" cy="-402" r="1.8"/><circle cx="591" cy="-91" r="1.3"/><circle cx="840" cy="-341" r="1.8"/><circle cx="392" cy="34" r="1.8"/><circle cx="279" cy="-164" r="1.8"/><circle cx="325" cy="-81" r="2.6"/><circle cx="19" cy="-48" r="1.3"/><circle cx="931" cy="-247" r="1.8"/><circle cx="742" cy="-123" r="2.6"/><circle cx="198" cy="29" r="1.3"/><circle cx="868" cy="-208" r="1.3"/><circle cx="121" cy="-357" r="1.3"/><circle cx="345" cy="-267" r="2.6"/><circle cx="83" cy="139" r="1.8"/><circle cx="1193" cy="-165" r="1.8"/><circle cx="72" cy="-295" r="2.6"/><circle cx="599" cy="-1" r="2.6"/><circle cx="410" cy="69" r="1.3"/><circle cx="495" cy="29" r="1.8"/><circle cx="1007" cy="-383" r="1.3"/><circle cx="862" cy="34" r="1.3"/><circle cx="876" cy="-200" r="1.8"/><circle cx="384" cy="-388" r="1.3"/><circle cx="520" cy="-161" r="1.3"/><circle cx="1076" cy="-207" r="1.3"/><circle cx="854" cy="-153" r="1.3"/><circle cx="665" cy="-368" r="1.8"/><circle cx="1157" cy="-301" r="2.6"/><circle cx="825" cy="-379" r="1.8"/><circle cx="793" cy="-325" r="1.8"/><circle cx="431" cy="166" r="1.3"/><circle cx="689" cy="-117" r="2.6"/><circle cx="965" cy="-98" r="1.8"/><circle cx="1081" cy="-200" r="2.6"/><circle cx="549" cy="-74" r="1.8"/><circle cx="1016" cy="-344" r="1.8"/><circle cx="391" cy="-375" r="1.8"/><circle cx="261" cy="-145" r="2.6"/><circle cx="123" cy="-249" r="2.6"/><circle cx="951" cy="162" r="1.8"/><circle cx="826" cy="-21" r="1.3"/></g>
+<circle cx="860" cy="110" r="118" fill="#9db4ff" opacity=".22"/><circle cx="860" cy="110" r="82" fill="#f3f5ff"/><g fill="#d3dbf8"><circle cx="832" cy="86" r="17"/><circle cx="884" cy="136" r="23"/><circle cx="896" cy="76" r="9"/><circle cx="838" cy="146" r="8"/></g>
+<g fill="#7d96e6" opacity=".85"><path d="M520 90a26 26 0 0 1 48-12 34 34 0 0 1 62 12 18 18 0 0 1 0 22H514a14 14 0 0 1 6-22Z"/><path d="M1010 40a22 22 0 0 1 42-10 30 30 0 0 1 54 10 15 15 0 0 1 0 19H1004a12 12 0 0 1 6-19Z"/></g>
+<g class="L" fill="url(#g1)"><use href="#h1"/><use href="#h1" x="1200"/></g>
+<g class="L" fill="url(#g2)"><use href="#h2"/><use href="#h2" x="1200"/></g>
+<g class="L" fill="url(#g3)"><use href="#h3"/><use href="#h3" x="1200"/></g>
+<rect y="384" width="2400" height="80" fill="#121944"/><rect y="380" width="2400" height="16" fill="#3fb4dd"/><rect y="380" width="2400" height="5" fill="#b4efff"/>
+<g class="L" id="turf" fill="#3fb4dd"></g>
+<g id="things"></g>
+<ellipse id="shade" cx="150" cy="384" rx="30" ry="5" fill="#0a0e2b" opacity=".55"/>
+<g id="bot"><g transform="translate(150 380)">
+<rect id="l1" x="-17" y="-16" width="12" height="16" rx="5" fill="#a9b9f2"/><rect id="l2" x="6" y="-16" width="12" height="16" rx="5" fill="#a9b9f2"/>
+<path d="M0-68v-16" stroke="#a9b9f2" stroke-width="4"/><circle cy="-87" r="7" fill="#ff5a4d"/>
+<rect x="-29" y="-70" width="58" height="60" rx="20" fill="#ffd84d"/><path d="M-29-34v4a20 20 0 0 0 20 20H9a20 20 0 0 0 20-20v-20C20-30-4-26-29-34Z" fill="#e8a52e"/><path d="M-20-60q6-7 16-7" stroke="#fff6cf" stroke-width="4" fill="none" stroke-linecap="round"/>
+<rect x="-12" y="-57" width="40" height="25" rx="12" fill="#170a22"/><circle cx="1" cy="-45" r="5" fill="#8ff3e0"/><circle cx="17" cy="-45" r="5" fill="#8ff3e0"/>
+<path d="M-27-28Q0-18 27-28v9Q0-9-27-19Z" fill="#ff5a4d"/><path d="M-26-26l-24-7 5 9-9 6 28 3Z" fill="#d93f42"/>
+</g></g>
+</svg>
+</header>
+
+<main>
+<style>
+#games{background:var(--ground)}
+#games .in{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.15fr);gap:36px 6vw;align-items:center}
+#games p{margin-top:16px}#games .btn{margin-top:26px}
+.soon{display:block;width:100%;height:auto}
+@media(max-width:680px){#games .in{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section class="band" id="games"><div class="in">
+<div><h2>Our first game is in the works</h2>
+<p>We are starting with Android games you can learn in seconds and play in short breaks. Each one will be listed here with its Google Play link as soon as it is live.</p>
+<a class="btn" href="#contact">Ask about our games</a></div>
+<svg class="soon" viewBox="0 0 560 330" role="img" aria-label="A phone buried in the ground showing a game level, surrounded by crystals and coins">
+<rect width="560" height="330" rx="26" fill="#0a0e2b"/>
+<path d="M0 90Q90 40 190 78T390 60 560 96V26a26 26 0 0 0-26-26H26A26 26 0 0 0 0 26Z" fill="#263380"/>
+<g><path d="M62 330l-22-92 26-44 30 40 6 96Z" fill="#ff7aa5"/><path d="M66 194l30 40 6 96H78Z" fill="#c43f74"/><path d="M118 330l-10-52 18-26 22 30 2 48Z" fill="#ffb9cf"/><path d="M126 252l22 30 2 48h-20Z" fill="#d9769b"/></g>
+<g><path d="M476 330l-14-74 26-40 34 46-4 68Z" fill="#5fd3bd"/><path d="M488 216l34 46-4 68h-24Z" fill="#2f9a90"/><path d="M432 330l-6-38 16-22 18 24v36Z" fill="#ff7aa5"/><path d="M442 270l18 24v36h-14Z" fill="#c43f74"/></g>
+<g transform="rotate(-7 280 170)"><rect x="140" y="82" width="292" height="152" rx="24" fill="#050820"/><rect x="134" y="74" width="292" height="152" rx="24" fill="#170a22"/><rect x="136" y="76" width="288" height="148" rx="22" fill="none" stroke="#5a69b5" stroke-width="2"/>
+<svg x="152" y="86" width="256" height="128" viewBox="0 0 256 128"><rect width="256" height="128" rx="12" fill="#4767cf"/><circle cx="196" cy="38" r="22" fill="#f3f5ff"/><path d="M0 84Q50 40 104 76T256 62v54H0Z" fill="#223279"/><path d="M0 104h92v24H12a12 12 0 0 1-12-12ZM128 104h128v12a12 12 0 0 1-12 12H128Z" fill="#121944"/><path d="M0 102h92v6H0ZM128 102h128v6H128Z" fill="#3fb4dd"/><rect x="146" y="68" width="46" height="9" rx="4" fill="#121944"/><g fill="#ffd84d" stroke="#b9851b" stroke-width="2"><circle cx="110" cy="56" r="6"/><circle cx="130" cy="50" r="6"/><circle cx="169" cy="56" r="6"/></g><g transform="translate(66 102) scale(.5)"><rect x="-29" y="-64" width="58" height="60" rx="20" fill="#ffd84d"/><rect x="-12" y="-51" width="40" height="25" rx="12" fill="#170a22"/><circle cx="1" cy="-39" r="5" fill="#8ff3e0"/><circle cx="17" cy="-39" r="5" fill="#8ff3e0"/></g></svg></g>
+<g fill="#ffd84d" stroke="#b9851b" stroke-width="4"><circle cx="82" cy="140" r="14"/><circle cx="478" cy="150" r="14"/><circle cx="220" cy="292" r="14"/><circle cx="350" cy="284" r="10"/></g>
+</svg>
+</div></section>
+
+<style>
+#process{background:var(--deep)}
+ol{list-style:none;margin:40px 0 0;padding:0;display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:20px;align-items:end}
+ol li{display:grid;gap:14px}ol p{font-size:16px}
+ol i{display:block;border-radius:12px 12px 0 0;background:linear-gradient(#b4efff 0 5px,#3fb4dd 5px 14px,#263380 14px)}
+ol li:nth-child(1) i{height:44px}ol li:nth-child(2) i{height:84px}ol li:nth-child(3) i{height:124px}ol li:nth-child(4) i{height:164px;background:linear-gradient(#ffd3e0 0 5px,var(--gold) 5px 14px,#b33a66 14px)}
+@media(max-width:680px){ol{grid-template-columns:minmax(0,1fr);gap:26px}ol li i{height:14px!important;border-radius:7px}ol li:nth-child(1) i{width:40%}ol li:nth-child(2) i{width:60%}ol li:nth-child(3) i{width:80%}}
+</style>
+<section class="band" id="process"><div class="in">
+<h2>From idea to Google Play</h2>
+<ol>
+<li><div><h3>Idea</h3><p>We sketch one simple thing that is fun to repeat.</p></div><i></i></li>
+<li><div><h3>Build</h3><p>We make a playable version and keep what works.</p></div><i></i></li>
+<li><div><h3>Test</h3><p>Real players try it on their own Android phones.</p></div><i></i></li>
+<li><div><h3>Release</h3><p>The game goes live on Google Play, then we improve it from feedback.</p></div><i></i></li>
+</ol></div></section>
+
+<style>
+#contact{background:var(--gold);color:var(--ink)}
+#contact p{margin-top:14px;font-size:18px}
+.mail{display:block;margin:28px 0 22px;font:400 clamp(23px,5.6vw,64px)/1.1 "Lilita One","Arial Black",sans-serif;text-decoration-thickness:3px;text-underline-offset:.16em}
+#contact .btn{background:var(--ink);color:#fff;box-shadow:0 5px 0 #a82f5c}#contact :focus-visible{outline-color:var(--ink)}
+</style>
+<section class="band" id="contact"><div class="in">
+<h2>Say hello</h2>
+<p>Write to us about our games, testing an early version, or working together.</p>
+<a class="mail" id="mail" href="mailto:tiscopedigital@gmail.com">tiscopedigital@gmail.com</a>
+<button class="btn" id="copy" type="button">Copy email address</button>
+</div></section>
+
+<style>
+#privacy{background:var(--ground)}
+#privacy .in{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,2fr);gap:28px 5vw}
+#privacy h3{margin:26px 0 6px;font-size:21px}#privacy h3:first-child{margin-top:0}
+@media(max-width:680px){#privacy .in{grid-template-columns:minmax(0,1fr)}}
+footer{background:var(--deep);padding:30px max(5vw,16px)}footer .in{display:flex;flex-wrap:wrap;gap:12px 32px;justify-content:space-between;align-items:center;font-size:15px}
+</style>
+<section class="band" id="privacy"><div class="in">
+<div><h2>Privacy policy</h2><p style="margin-top:12px">For this website. Last updated 30 December 2026.</p></div>
+<div>
+<h3>What we collect here</h3><p>This website has no accounts, sign-up forms or advertising. The small game saves your best score in your own browser, and it is not sent to us.</p>
+<h3>Outside services</h3><p>The page loads its fonts from Google Fonts, and the company that hosts the site may process basic technical data, such as your IP address, to deliver it.</p>
+<h3>When you email us</h3><p>We receive your email address and whatever you write, and use them to reply. Ask us at any time to delete your messages.</p>
+<h3>Our games</h3><p>Each game we release will have its own privacy policy, linked from its Google Play page, explaining what that game collects.</p>
+</div></div></section>
+</main>
+<footer><div class="in"><a class="logo" href="#top">TISCOPE DIGITAL</a><span>© 2026 TISCOPE DIGITAL</span><span>Google Play is a trademark of Google LLC.</span></div></footer>
+
+<script>
+{
+const $=id=>document.getElementById(id),svg=$('scene'),layers=[...document.querySelectorAll('.L')],speed=[.06,.16,.4,1];
+$('turf').innerHTML=Array.from({length:40},(_,i)=>`<path d="M${i*60} 394h34l-8 ${10+i%3*5}-9-6-9 9Z"/>`).join('');
+const rock=x=>`<g transform="translate(${x} 382)"><path d="M-22 0l-6-26 14-20 12 16 9-26 17 28-4 28Z" fill="#5fd3bd"/><path d="M-14-46l12 16v30h-8ZM7-56l17 28-4 28H8Z" fill="#23807d"/></g>`;
+const coin=(x,y)=>`<g transform="translate(${x} ${y})"><circle r="15" fill="#b9851b"/><circle r="12" fill="#ffd84d"/><path d="M-4-6v12" stroke="#fff6cf" stroke-width="4" stroke-linecap="round"/></g>`;
+let run=false,y=0,v=0,dist=0,score=0,next=0,last=0,t0=0,best=0,items=[{x:560},{x:380,c:250},{x:700,c:300},{x:950}];
+try{best=+localStorage.getItem('tiscope-best')||0}catch{}
+const width=()=>{const r=svg.getBoundingClientRect();return r.width/Math.max(r.width/1200,r.height/460)};
+const draw=()=>{
+  layers.forEach((l,i)=>l.setAttribute('transform',`translate(${-(dist*speed[i]%1200)} 0)`));
+  $('things').innerHTML=items.map(o=>o.c?coin(o.x,o.c):rock(o.x)).join('');
+  $('bot').setAttribute('transform',`translate(0 ${-y})`);
+  $('shade').setAttribute('rx',Math.max(12,30-y/9));
+  const s=run&&!y?Math.sin(dist/16)*6:0;
+  $('l1').setAttribute('y',-16-Math.max(0,s));$('l2').setAttribute('y',-16+Math.min(0,s));
+};
+const end=()=>{
+  run=false;t0=performance.now();const top=score>best;
+  if(top){best=score;try{localStorage.setItem('tiscope-best',best)}catch{}}
+  $('play').textContent='Play again';
+  $('msg').textContent=top?`${score} points, your new best`:`${score} points. Best: ${best}`;
+};
+const tick=now=>{
+  if(!run)return;
+  const dt=Math.min(.034,(now-last)/1000);last=now;
+  const sp=Math.min(620,330+dist/45),dx=sp*dt;dist+=dx;
+  v-=2300*dt;y=Math.max(0,y+v*dt);if(!y)v=0;
+  next-=dx;
+  if(next<=0){
+    const x=width()+60;items.push({x});
+    if(Math.random()<.75)items.push({x,c:235});
+    if(Math.random()<.5)items.push({x:x+sp*.5,c:335});
+    next=sp*(1.05+Math.random()*.8);
+  }
+  const keep=[];let hit=false;
+  for(const o of items){
+    o.x-=dx;
+    if(o.c&&Math.abs(o.x-150)<40&&Math.abs(o.c-(340-y))<50){score+=5;continue}
+    if(!o.c){if(Math.abs(o.x-150)<36&&y<40)hit=true;if(!o.p&&o.x<110){o.p=1;score++}}
+    if(o.x>-60)keep.push(o);
+  }
+  items=keep;
+  if(hit)end();else{const m=`Score ${score}`;if($('msg').textContent!==m)$('msg').textContent=m;requestAnimationFrame(tick)}
+  draw();
+};
+const press=()=>{
+  if(run){if(!y)v=840;return}
+  if(performance.now()-t0<350&&t0)return;
+  run=true;y=v=score=dist=0;items=[];next=260;last=performance.now();
+  $('play').textContent='Jump';requestAnimationFrame(tick);
+};
+$('play').addEventListener('click',press);
+svg.addEventListener('pointerdown',press);
+addEventListener('keydown',e=>{
+  if(!run||(e.code!=='Space'&&e.code!=='ArrowUp'))return;
+  e.preventDefault();if(!e.repeat)press();
+});
+$('copy').addEventListener('click',async()=>{
+  try{await navigator.clipboard.writeText('tiscopedigital@gmail.com');$('copy').textContent='Copied'}
+  catch{getSelection().selectAllChildren($('mail'));$('copy').textContent='Selected, now copy it'}
+  setTimeout(()=>$('copy').textContent='Copy email address',2200);
+});
+draw();
+}
+</script>
+</body>
+</html>
